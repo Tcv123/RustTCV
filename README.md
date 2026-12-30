@@ -1,3 +1,3 @@
-# TCV map
+# Zenith maps
 
-The map for the TCV Rust server. Players download it automatically when they join.
+The maps for the Zenith Rust server. Players download the current one automatically when they join.
